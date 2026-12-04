@@ -1,0 +1,10 @@
+name: garnet-play-games
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: Google Play Games Services v2 (Android JNI bridge, achievements, leaderboards, Saved Games snapshots, events, server auth) for Garnet
+
+dependencies:
+  garnet-services:
+    github: garnet-engine/services
+    branch: main
